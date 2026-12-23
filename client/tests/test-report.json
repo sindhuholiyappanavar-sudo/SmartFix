@@ -1,0 +1,37 @@
+[
+  {
+    "Module": "01_Home_Dashboard",
+    "Status": "PASS",
+    "Details": "Test completed successfully"
+  },
+  {
+    "Module": "02_Login",
+    "Status": "PASS",
+    "Details": "Test completed successfully"
+  },
+  {
+    "Module": "03_Register",
+    "Status": "PASS",
+    "Details": "Test completed successfully"
+  },
+  {
+    "Module": "04_Protected_Route_Check",
+    "Status": "PASS",
+    "Details": "Test completed successfully"
+  },
+  {
+    "Module": "Student Modules",
+    "Status": "SKIP",
+    "Details": "Student login credentials not configured"
+  },
+  {
+    "Module": "Staff Management",
+    "Status": "SKIP",
+    "Details": "Maintenance credentials not configured"
+  },
+  {
+    "Module": "Admin Dashboard",
+    "Status": "SKIP",
+    "Details": "Admin credentials not configured"
+  }
+]

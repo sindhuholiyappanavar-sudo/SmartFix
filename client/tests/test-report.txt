@@ -1,0 +1,7 @@
+01_Home_Dashboard: PASS - Test completed successfully
+02_Login: PASS - Test completed successfully
+03_Register: PASS - Test completed successfully
+04_Protected_Route_Check: PASS - Test completed successfully
+Student Modules: SKIP - Student login credentials not configured
+Staff Management: SKIP - Maintenance credentials not configured
+Admin Dashboard: SKIP - Admin credentials not configured

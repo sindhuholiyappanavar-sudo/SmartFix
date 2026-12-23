@@ -1,0 +1,28 @@
+
+# Environment variables and passwords
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build files
+client/dist/
+dist/
+
+# Uploaded user files
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
